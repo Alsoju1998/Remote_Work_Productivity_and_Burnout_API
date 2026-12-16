@@ -6,7 +6,7 @@ API para el modelo Remote Work Productivity:
 Antes de iniciar:
 1. Vuelve a ejecutar la celda de preprocesamiento (OneHotEncoder) del notebook.
 2. Actualiza el paquete serializado según el bloque indicado después de este archivo.
-3. Guarda modelo_burnout_and_productivity.joblib en la misma carpeta que app.py.
+3. Guarda modelo_burnout_and_productivity (1).joblib en la misma carpeta que app.py.
 """
 
 import os
